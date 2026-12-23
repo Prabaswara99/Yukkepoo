@@ -1,0 +1,11 @@
+{
+  "name": "yuk-kepoo-studio",
+  "version": "7.2.0",
+  "private": true,
+  "scripts": {
+    "new": "node tools/new-episode.mjs",
+    "verify": "node tools/verify-episode.mjs",
+    "check:engine": "node tools/new-episode.mjs --check && node tools/verify-episode.mjs --check && node episodes/ep11-keringat-udara-lembap-gerah/scripts/produce_audio_v5.mjs --check && node episodes/ep12-jari-keriput-di-air/scripts/produce_audio_v5.mjs --check && node episodes/ep13-telinga-plop-di-pesawat/scripts/produce_audio_v5.mjs --check && node episodes/ep14-kenapa-es-bikin-brain-freeze/scripts/produce_audio_v5.mjs --check",
+    "typecheck:all": "cmd /c \"cd /d episodes\\_template-v7 && npx tsc --noEmit && cd /d ..\\ep11-keringat-udara-lembap-gerah && npx tsc --noEmit && cd /d ..\\ep12-jari-keriput-di-air && npx tsc --noEmit && cd /d ..\\ep13-telinga-plop-di-pesawat && npx tsc --noEmit && cd /d ..\\ep14-kenapa-es-bikin-brain-freeze && npx tsc --noEmit\""
+  }
+}

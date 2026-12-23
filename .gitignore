@@ -1,0 +1,7 @@
+.env
+node_modules/
+**/.vo-cache/
+debug.log
+episodes/
+_archive/
+tools/whisper/
