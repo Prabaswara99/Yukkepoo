@@ -2,6 +2,7 @@
 node_modules/
 **/.vo-cache/
 debug.log
-episodes/
+episodes/*
+!episodes/_template-v7/
 _archive/
 tools/whisper/

@@ -1,0 +1,13 @@
+[
+  {
+    "start": 0.2,
+    "end": 2.4,
+    "text": "Starter v7 siap pakai!",
+    "words": [
+      { "text": "Starter", "start": 0.2, "end": 0.8 },
+      { "text": "v7", "start": 0.85, "end": 1.3 },
+      { "text": "siap", "start": 1.35, "end": 1.8 },
+      { "text": "pakai!", "start": 1.85, "end": 2.4 }
+    ]
+  }
+]
